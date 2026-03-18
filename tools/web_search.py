@@ -1,7 +1,7 @@
 from typing import Any, Optional
 from smolagents.tools import Tool
-import ddgs
 import time
+import ddgs
 
 class DuckDuckGoSearchTool(Tool):
     """Web search tool that performs searches using the DuckDuckGo search engine.
